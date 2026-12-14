@@ -1,88 +1,41 @@
-# Hi, I'm Pierre-Yves
+**Software Developer | Backend Development | Python**
 
-**Junior Cybersecurity | Offensive Security & Application Security**
+Software developer with a French RNCP Level 6 qualification in application development (Concepteur Développeur d’Applications) from Holberton School.
 
-After several years in operational management, I transitioned into IT and cybersecurity and completed my cybersecurity specialization at Holberton School in September 2026.
+My interests focus on backend development, software quality and application security. Before transitioning into software development, I spent eight years in operational management.
 
-I'm particularly interested in penetration testing, vulnerability analysis and application security, while continuing to develop my knowledge of defensive security and DevSecOps.
-
-🎯 **Seeking my first cybersecurity role — Available from December 21, 2026.**
-
----
+Currently seeking a permanent or fixed-term software development position in Geneva, Lausanne or neighbouring France. Available from December 21, 2026.
 
 ## Experience & Projects
 
-### WOCSA — Cybersecurity Platform Development Intern
-*October – December 2026*
+### WOCSA — Software Development Internship
 
-Contributing to **WOCShAck-platform**, a Django-based platform supporting an international student bug bounty challenge.
+Contributing to existing Python and Django applications through backend development, service integration, bug fixing, automated testing and technical documentation.
 
-- Backend development, bug fixing and regression testing
-- Git repository indexing improvements
-- MITRE CWE parser compatibility fix affecting CVSS forms
-- Collaborative development with GitHub Pull Requests and CI checks
+Collaborative development using Git, pull requests and continuous integration.
 
-**Stack:** Python, Django, Docker, Git, GitHub Actions
+### Phish E.A.T. — Security Awareness Platform
 
-### Phish E.A.T. — Phishing Simulation Platform
+Team-developed web application for managing security awareness campaigns and reporting.
 
-Functional MVP developed in a team of two to support employee phishing awareness.
+Contributions focused on backend development, business logic, external API integration and application lifecycle management.
 
-- Campaign management, tracking and reporting
-- GoPhish integration and security-focused architecture
-- Access control, data protection and audit logging
+**Stack:** Python, Flask, PostgreSQL, SQLAlchemy, Docker.
 
-**Stack:** Flask, PostgreSQL, GoPhish, Docker
+### Laeh Tattoo — Client Web Application
 
-### Laeh Tattoo — Web Application
+Designed, developed and deployed a web application with an administration interface for a tattoo studio.
 
-Designed, developed and deployed a web application on a Linux VPS.
+**Stack:** Python, Flask, SQLAlchemy, SQLite, Linux, Nginx.
 
-**Stack:** Flask, SQLAlchemy, Nginx, Gunicorn, HTTPS, DNS
+## Technical Focus
 
-[Live website](https://www.laehtattoo.com)
+- **Backend:** Python, Django, Flask, REST APIs
+- **Databases:** SQL, PostgreSQL, SQLite, SQLAlchemy
+- **Development tools:** Git, GitHub, Docker, Linux
+- **Software quality:** Automated testing, debugging, continuous integration
+- **Complementary background:** Application security
 
----
+## Contact
 
-## Technical Skills
-
-**Systems & Tools**
-
-<img src="https://skillicons.dev/icons?i=linux,windows,docker,git,github" alt="Linux, Windows, Docker, Git, GitHub" />
-
-TCP/IP · DNS · Active Directory fundamentals
-
-**Cybersecurity**
-
-<img src="https://skillicons.dev/icons?i=kali" alt="Kali Linux" />
-
-Nmap · Wireshark · Burp Suite · Metasploit · OWASP Top 10
-
-Vulnerability analysis · AD Security · SIEM/EDR fundamentals
-
-**Development**
-
-<img src="https://skillicons.dev/icons?i=python,bash,c,js,flask,django,postgres" alt="Python, Bash, C, JavaScript, Flask, Django, PostgreSQL" />
-
-SQLAlchemy · REST APIs · Automated testing
-
----
-
-## Security Practice
-
-Member of the international **Holberton Red Team Department**, developing offensive security skills through authorized exercises, vulnerability analysis and technical reporting.
-
-Regular hands-on practice with:
-
-- **TryHackMe** · **Hack The Box** · **PortSwigger Web Security Academy**
-- Web, network and Active Directory security
-- Controlled exploitation and remediation reporting
-- Log analysis, incident investigation and reverse engineering fundamentals
-
----
-
-## About My Background
-
-My previous management experience strengthened my communication, teamwork, organization and problem-solving skills — which I now bring to technical projects.
-
-**Let's connect:** [LinkedIn](https://www.linkedin.com/in/pierre-yves-fauconnet/)
+[LinkedIn](https://www.linkedin.com/in/pierre-yves-fauconnet/)
