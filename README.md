@@ -26,9 +26,11 @@ Contributions focused on backend development, business logic, external API integ
 
 ### Laeh Tattoo — Client Web Application
 
-Designed, developed and deployed a web application with an administration interface for a tattoo studio.
+Designed, developed and deployed a web application for a tattoo studio, including a public-facing website and an administration interface.
 
-**Stack:** Python, Flask, SQLAlchemy, SQLite, Linux, Nginx.
+The project covered requirements analysis, full-stack development, database management, application security and Linux server deployment.
+
+**Stack:** Python, Flask, SQLAlchemy, SQLite, Linux, Nginx, Gunicorn.
 
 ## Technical Focus
 
