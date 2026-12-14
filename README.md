@@ -1,4 +1,6 @@
-**Software Developer | Backend Development | Python**
+# Software Developer
+
+**Backend Development · Python**
 
 Software developer with a French RNCP Level 6 qualification in application development (Concepteur Développeur d’Applications) from Holberton School.
 
